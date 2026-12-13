@@ -1,0 +1,97 @@
+{
+  "source": "WordPress.com WXR export dated 2026-12-13",
+  "domain": "zihan-qiu.com",
+  "repository": "zihan-qiu/zihan-qiu.github.io",
+  "branch": "main",
+  "published_wordpress_pages": [
+    {
+      "wp_id": 1,
+      "title": "Video",
+      "route": "/video/"
+    },
+    {
+      "wp_id": 41,
+      "title": "Sound",
+      "route": "/sound/"
+    },
+    {
+      "wp_id": 42,
+      "title": "Installation",
+      "route": "/installation/"
+    },
+    {
+      "wp_id": 43,
+      "title": "Pinyin",
+      "route": "/video/pinyin/"
+    },
+    {
+      "wp_id": 46,
+      "title": "Sculpture",
+      "route": "/sculpture/"
+    },
+    {
+      "wp_id": 47,
+      "title": "Writing",
+      "route": "/writing/"
+    },
+    {
+      "wp_id": 127,
+      "title": "Do Not Disturb",
+      "route": "/sculpture/do-not-disturb/"
+    },
+    {
+      "wp_id": 62,
+      "title": "Trace-touching",
+      "route": "/installation/trace-touching/"
+    },
+    {
+      "wp_id": 64,
+      "title": "Let my name be the address",
+      "route": "/sculpture/let-my-name-be-the-address/"
+    },
+    {
+      "wp_id": 75,
+      "title": "Seed",
+      "route": "/video/seed/"
+    },
+    {
+      "wp_id": 78,
+      "title": "How to recognize mechanical noise art",
+      "route": "/video/how-to-recognize-mechanical-noise-art/"
+    },
+    {
+      "wp_id": 81,
+      "title": "Crack in the ceiling",
+      "route": "/video/crack-in-the-ceiling/"
+    },
+    {
+      "wp_id": 83,
+      "title": "Watch",
+      "route": "/video/watch/"
+    },
+    {
+      "wp_id": 85,
+      "title": "Underground River",
+      "route": "/video/underground-river/"
+    },
+    {
+      "wp_id": 216,
+      "title": "Untitled",
+      "route": "/video/untitled/",
+      "listed_in_video_index": false
+    }
+  ],
+  "legacy_aliases": [
+    {
+      "from": "/about/pinyin/",
+      "to": "/video/pinyin/"
+    }
+  ],
+  "notes": [
+    "All published WordPress pages are represented.",
+    "The published Hello World! starter post is retained at its date-based route but not linked from portfolio navigation.",
+    "Draft Jetpack product records are not published.",
+    "WordPress theme templates and global styles are reimplemented as static HTML/CSS; they are not imported as a WordPress theme.",
+    "Only six images embedded in published portfolio pages are optimized for the site; the full 24-file media TAR remains in the separate backup."
+  ]
+}

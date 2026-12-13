@@ -1,19 +1,24 @@
-# Zihan Qiu — Portfolio
+# Zihan Qiu — GitHub Pages portfolio
 
-A static, responsive portfolio index for Zihan Qiu.
+Static portfolio site prepared from the WordPress.com WXR export dated 2026-12-13 and the verified media TAR archive.
 
-## Preview branch
-This first preview is committed to `migration/portfolio-v1`; it has not been merged into `main` and is not yet live on the custom domain.
+## Deploy
+- Repository: `zihan-qiu/zihan-qiu.github.io`
+- Branch: `main`
+- Publish source: `/` (root)
+- Custom domain: `zihan-qiu.com`
+- Keep `CNAME` in the repository root.
 
-## Sections
-- Video: six works linked to the original YouTube videos
-- Sound: two work entries transcribed from the WordPress export
-- Sculpture: five views of *Let my name be the address* and *Do Not Disturb*
-- Installation: *Trace-touching*
-- Writing: section retained
+## Content
+- Video, Sound, Sculpture, Installation, Writing sections.
+- Video and installation pages preserve the YouTube IDs found in the WordPress export.
+- Sculpture pages use optimized WebP copies of images embedded in the original pages.
+- Legacy `/about/pinyin/` route redirects to `/video/pinyin/`.
+- The published but unlinked `Untitled` video page is retained at `/video/untitled/` but not listed in the Video index.
+- The WordPress default `Hello World!` post is retained at its original date-based route but is not featured in the portfolio navigation.
 
-## Important migration notes
-- The image URLs in this first preview still point to the original WordPress media URLs. They must be moved into this repository and tested before WordPress hosting is cancelled.
-- Legacy WordPress routes and individual project URLs still need compatibility pages.
-- The WordPress WXR and media TAR backups remain separate and should be retained.
-- Keep the existing CNAME file and GitHub Pages custom-domain / HTTPS settings.
+## Design
+Dark panoramic index with floating section labels, restrained typography, and responsive mobile layout. The page content is kept to text and media present in the source export; no biography or project descriptions have been invented.
+
+## Important
+The source TAR and WXR export are preserved separately in the backup bundle. This repository contains optimized web copies of only the images used by the migrated portfolio pages.
