@@ -1,27 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zihan Qiu</title>
-  <style>
-    body {
-      background: #000;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-    }
-    h1 {
-      font-size: 24px;
-      font-weight: normal;
-      letter-spacing: 2px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070809">
+<title>Index — Zihan Qiu</title>
+<meta name="description" content="Selected works across video, sound, sculpture, installation, and writing.">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/assets/favicon.gif" type="image/gif">
+<style>
+/* Homepage: retain the original spatial composition, with category labels as the focus. */
+.site-header { padding: 22px clamp(20px, 4.2vw, 72px); }
+.brand { font-size: 9px; letter-spacing: .16em; font-weight: 300; color: var(--muted); }
+.header-meta { gap: clamp(12px, 2vw, 28px); font-size: 9px; font-weight: 300; }
+.hero { min-height: min(850px, calc(100svh - 70px)); }
+.hero::before { inset: 12% 4% 13%; }
+.hero::after { height: 62%; }
+.hero-coordinate { font-size: 8px; letter-spacing: .16em; }
+.floating-link {
+  font-size: clamp(11px, .9vw, 13px);
+  font-weight: 300;
+  letter-spacing: .015em;
+  padding: 8px 0;
+}
+.floating-link::before { width: 4px; height: 4px; margin-right: 8px; }
+.floating-link:hover { transform: translateY(-2px); }
+.hero-note { font-size: 8px; letter-spacing: .14em; }
+.site-footer { font-size: 8px; letter-spacing: .12em; }
+@media (max-width: 760px) {
+  .site-header { padding: 18px 20px; }
+  .header-meta { gap: 10px; font-size: 8px; }
+  .hero { min-height: calc(100svh - 64px); }
+  .floating-link { font-size: 11px; }
+  .floating-link.video { left: 9%; top: 16%; }
+  .floating-link.sound { left: 55%; top: 46%; }
+  .floating-link.sculpture { right: 8%; top: 60%; }
+  .floating-link.installation { left: 10%; bottom: 19%; }
+  .floating-link.writing { right: 12%; bottom: 9%; }
+  .hero-note { max-width: 42%; line-height: 1.7; }
+}
+</style>
 </head>
 <body>
-  <h1>Zihan Qiu</h1>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Portfolio index">INDEX</a>
+  <nav class="header-meta" aria-label="Main navigation">
+    <a href="/video/">Video</a>
+    <a href="/sound/">Sound</a>
+    <a href="/sculpture/">Sculpture</a>
+    <a href="/installation/">Installation</a>
+    <a href="/writing/">Writing</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero" aria-label="Portfolio categories">
+  <div class="hero-coordinate top">PORTFOLIO / INDEX</div>
+  <a class="floating-link video" href="/video/">Video</a>
+  <a class="floating-link sound" href="/sound/">Sound</a>
+  <a class="floating-link sculpture" href="/sculpture/">Sculpture</a>
+  <a class="floating-link installation" href="/installation/">Installation</a>
+  <a class="floating-link writing" href="/writing/">Writing</a>
+  <div class="hero-note">A field of works / 2019—2025</div>
+  <div class="hero-coordinate bottom">SELECTED WORKS</div>
+</section>
+</main>
+<footer class="site-footer"><span>Index</span><span>Video · Sound · Sculpture · Installation · Writing</span></footer>
 </body>
 </html>
