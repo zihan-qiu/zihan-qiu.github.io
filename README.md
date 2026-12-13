@@ -2,23 +2,26 @@
 
 Static portfolio site prepared from the WordPress.com WXR export dated 2026-12-13 and the verified media TAR archive.
 
-## Deploy
+## Preview
 - Repository: `zihan-qiu/zihan-qiu.github.io`
-- Branch: `main`
-- Publish source: `/` (root)
+- Preview branch: `migration/portfolio-v1`
+- Production branch: `main` (unchanged)
 - Custom domain: `zihan-qiu.com`
-- Keep `CNAME` in the repository root.
 
 ## Content
 - Video, Sound, Sculpture, Installation, Writing sections.
-- Video and installation pages preserve the YouTube IDs found in the WordPress export.
-- Sculpture pages use optimized WebP copies of images embedded in the original pages.
+- Video and installation pages use the YouTube IDs found in the WordPress export.
+- Sculpture pages use six self-hosted optimized WebP images from the WordPress media archive.
+- The site icon is stored locally at `assets/favicon.gif`.
 - Legacy `/about/pinyin/` route redirects to `/video/pinyin/`.
-- The published but unlinked `Untitled` video page is retained at `/video/untitled/` but not listed in the Video index.
-- The WordPress default `Hello World!` post is retained at its original date-based route but is not featured in the portfolio navigation.
+- The published but unlinked `Untitled` page is retained at `/video/untitled/`.
+- The WordPress default `Hello World!` post is retained at its original date-based route, not featured in portfolio navigation.
 
-## Design
-Dark panoramic index with floating section labels, restrained typography, and responsive mobile layout. The page content is kept to text and media present in the source export; no biography or project descriptions have been invented.
+## Homepage direction
+The homepage uses the original spatial arrangement of the floating category labels. The artist name and personal introduction are intentionally omitted; typography is small and restrained.
 
-## Important
-The source TAR and WXR export are preserved separately in the backup bundle. This repository contains optimized web copies of only the images used by the migrated portfolio pages.
+## Deployment
+Publish from `main` / root after review. Keep `CNAME` at repository root and retain the existing GitHub Pages custom-domain and HTTPS settings.
+
+## Backups and scope
+The original WXR export and full media TAR remain in the separate verified backup bundle. This repository contains optimized web copies of the images used by the portfolio. It does not include WordPress plugin files, PHP theme source, hosting settings, DNS registrar configuration, or a complete database backup.
