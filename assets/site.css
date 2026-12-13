@@ -135,3 +135,74 @@ main { min-height: calc(100vh - 74px); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+
+/* Category-led homepage: the work categories, not the artist's name, are the index. */
+body.home-index { min-height: 100svh; overflow-x: hidden; }
+.home-index .index-header {
+  position: absolute; top: 0; left: 0; right: 0; width: 100%;
+  border-bottom: 0; padding-top: 28px; padding-bottom: 28px;
+}
+.index-mark, .index-meta {
+  color: rgba(232,233,229,.48); font-size: 9px; letter-spacing: .17em;
+  text-transform: uppercase;
+}
+.home-index main { min-height: 100svh; }
+.category-field {
+  position: relative; min-height: 100svh; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(84,96,83,.12) 0%, rgba(24,29,26,.055) 31%, transparent 66%),
+    radial-gradient(ellipse at 9% 88%, rgba(110,113,102,.035), transparent 42%);
+}
+.category-orbit {
+  position: absolute; inset: 14% 8% 13%;
+  border: 1px solid rgba(232,233,229,.075);
+  border-radius: 50%; transform: scaleX(1.12);
+  pointer-events: none;
+}
+.category-orbit::before {
+  content: ""; position: absolute; inset: 13% 12%;
+  border: 1px solid rgba(232,233,229,.035); border-radius: 50%;
+}
+.category-orbit::after {
+  content: ""; position: absolute; top: 50%; left: 7%; right: 7%;
+  height: 1px; background: linear-gradient(90deg, transparent, rgba(232,233,229,.07), transparent);
+}
+.category-node {
+  position: absolute; z-index: 1; display: flex; flex-direction: column;
+  gap: 7px; padding: 8px 0; width: max-content;
+  transition: color .25s ease, transform .35s ease;
+}
+.category-node:hover { color: var(--accent); transform: translateY(-5px); }
+.category-number {
+  color: rgba(232,233,229,.38); font-size: 9px; letter-spacing: .17em;
+}
+.category-name {
+  color: var(--fg); font-size: clamp(1.8rem, 4.1vw, 4.5rem);
+  font-weight: 300; line-height: 1; letter-spacing: -.075em;
+}
+.category-node:hover .category-name { color: var(--accent); }
+.category-video { left: 15%; top: 25%; }
+.category-sound { right: 19%; top: 19%; }
+.category-sculpture { left: 43%; top: 45%; }
+.category-installation { left: 19%; bottom: 19%; }
+.category-writing { right: 17%; bottom: 17%; }
+.home-index .index-footer {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  border-top: 0; color: rgba(232,233,229,.38);
+  padding-top: 22px; padding-bottom: 22px;
+}
+@media (max-width: 760px) {
+  .home-index .index-header { padding: 20px; }
+  .index-mark, .index-meta { font-size: 8px; }
+  .category-field { min-height: 850px; min-height: max(850px, 100svh); }
+  .category-orbit { inset: 15% -21% 12%; transform: scaleX(1); }
+  .category-orbit::before { inset: 11% 12%; }
+  .category-video { left: 9%; top: 22%; }
+  .category-sound { right: 10%; top: 36%; }
+  .category-sculpture { left: 23%; top: 49%; }
+  .category-installation { left: 8%; top: 66%; bottom: auto; }
+  .category-writing { right: 11%; top: 80%; bottom: auto; }
+  .category-name { font-size: clamp(2rem, 8.5vw, 3.4rem); }
+  .home-index .index-footer { padding: 18px 20px; }
+}
