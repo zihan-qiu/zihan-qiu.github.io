@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zihan-qiu.com/sitemap.xml
