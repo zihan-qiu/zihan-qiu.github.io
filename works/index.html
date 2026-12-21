@@ -24,7 +24,38 @@
   padding: 8px 0;
 }
 .floating-link::before { width: 4px; height: 4px; margin-right: 8px; }
-.floating-link:hover { transform: translateY(-2px); }
+.hero .floating-link { --dx: clamp(5px, 1.1vw, 17px); --dy: clamp(6px, 1.7svh, 16px); }
+.hero .floating-link:hover { color: #fff; transform: none; }
+.hero .floating-link::after { content: ""; position: absolute; inset: -8px; }
+.floating-link.video { --x: 13s; --y: 8.6s; --phase: -2s; }
+.floating-link.sound { --x: 17s; --y: 10.4s; --phase: -8s; }
+.floating-link.sculpture { --x: 15.2s; --y: 11.6s; --phase: -4.8s; }
+.floating-link.installation { --x: 18.5s; --y: 9.4s; --phase: -6.3s; }
+.floating-link.writing { --x: 12.4s; --y: 7.8s; --phase: -1.2s; }
+@keyframes sway {
+  from { translate: calc(-1 * var(--dx)) 0; rotate: -1.3deg; }
+  to { translate: var(--dx) 0; rotate: 1.3deg; }
+}
+@keyframes rise {
+  from { transform: translateY(var(--dy)); }
+  to { transform: translateY(calc(-1 * var(--dy))); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero .floating-link {
+    animation: sway calc(var(--x) / 2) ease-in-out var(--phase) infinite alternate,
+               rise calc(var(--y) / 2) ease-in-out var(--phase) infinite alternate;
+  }
+  .hero .floating-link:is(:hover, :focus, :active) { animation-play-state: paused; }
+}
+@media (max-width: 760px) {
+  .hero .floating-link { --dy: clamp(4px, 1.3svh, 10px); }
+  .hero .floating-link.writing { bottom: 15%; }
+  .hero .hero-coordinate.bottom { bottom: 4%; }
+  .hero .floating-link.video { top: 20%; }
+  .hero .floating-link.sculpture { top: 56%; }
+  .hero .floating-link.sound { left: 40%; top: 38%; }
+  .hero { min-height: max(450px, calc(100svh - 64px)); }
+}
 .hero-note { font-size: 8px; letter-spacing: .14em; }
 .site-footer { font-size: 8px; letter-spacing: .12em; }
 @media (max-width: 760px) {
